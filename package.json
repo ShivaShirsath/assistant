@@ -45,7 +45,7 @@
     "build": "vite build && vite build --config vite.lib.config.js",
     "build:demo": "vite build",
     "build:lib": "vite build --config vite.lib.config.js",
-    "prepack": "vite build --config vite.lib.config.js",
+    "prepare": "vite build --config vite.lib.config.js",
     "preview": "vite preview",
     "test": "vitest run"
   },
