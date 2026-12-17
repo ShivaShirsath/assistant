@@ -1,0 +1,71 @@
+{
+  "name": "@shivashirsath/assistant",
+  "version": "0.1.0",
+  "description": "Drop-in Morphkit + Gemini AI voice & DOM/action controller plugin for any React project, with per-project admin settings, auto multilingual audio recognition, and web search.",
+  "type": "module",
+  "license": "MIT",
+  "author": "ShivaShirsath",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShivaShirsath/assistant.git"
+  },
+  "homepage": "https://github.com/ShivaShirsath/assistant#readme",
+  "keywords": [
+    "react",
+    "ai-assistant",
+    "gemini",
+    "morphkit",
+    "voice-assistant",
+    "vad",
+    "dom-automation",
+    "plugin"
+  ],
+  "main": "./dist/assistant.js",
+  "module": "./dist/assistant.js",
+  "exports": {
+    ".": {
+      "import": "./dist/assistant.js",
+      "default": "./dist/assistant.js"
+    },
+    "./css": "./dist/assistant.css",
+    "./assistant.css": "./dist/assistant.css",
+    "./src": "./src/lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "sideEffects": [
+    "*.css"
+  ],
+  "files": [
+    "dist",
+    "src/lib",
+    "README.md"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && vite build --config vite.lib.config.js",
+    "build:demo": "vite build",
+    "build:lib": "vite build --config vite.lib.config.js",
+    "prepack": "vite build --config vite.lib.config.js",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@google/genai": "^3.11.1",
+    "@shivashirsath/morphkit": "github:ShivaShirsath/morphkit"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^31.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

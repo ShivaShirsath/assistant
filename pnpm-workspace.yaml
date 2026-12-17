@@ -1,0 +1,4 @@
+minimumReleaseAgeExclude:
+  - '@google/genai@3.11.1'
+allowBuilds:
+  protobufjs: false
