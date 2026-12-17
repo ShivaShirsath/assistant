@@ -17,7 +17,15 @@ A drop-in React AI assistant plugin styled with [`@shivashirsath/morphkit`](http
 ## Installation
 
 ```bash
+pnpm add github:ShivaShirsath/assistant github:ShivaShirsath/morphkit
+```
+
+Or if `@shivashirsath/morphkit` is already installed in your project:
+
+```bash
 pnpm add github:ShivaShirsath/assistant
+# or with npm 12+:
+npm install --allow-git=all github:ShivaShirsath/assistant
 ```
 
 Or clone and run the interactive playground locally:

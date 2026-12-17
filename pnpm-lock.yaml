@@ -11,10 +11,10 @@ importers:
       '@google/genai':
         specifier: ^3.11.1
         version: 3.11.1
+    devDependencies:
       '@shivashirsath/morphkit':
         specifier: github:ShivaShirsath/morphkit
         version: https://codeload.github.com/ShivaShirsath/morphkit/tar.gz/23cc92a2eed754a548ddab916d3e0b182c0a6354(react@19.3.1)
-    devDependencies:
       '@vitejs/plugin-react':
         specifier: ^6.3.1
         version: 6.3.1(vite@8.4.4(@types/node@26.6.12))
